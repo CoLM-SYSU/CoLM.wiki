@@ -1,3 +1,4 @@
 Welcome to the CoLM wiki!
 
-Data download pages:
+See the sidebar for links to useful pages.
+
