@@ -1,4 +1,4 @@
 Welcome to the CoLM wiki!
 
-See the sidebar for links to useful pages.
+See the sidebar for useful links.
 
